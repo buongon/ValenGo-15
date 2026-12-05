@@ -1,0 +1,162 @@
+body {
+  background-color: whitesmoke;
+  font-family: Arial, Helvetica, sans-serif;
+  color: #222222;
+}
+
+h1,
+h2,
+h3 {
+  font-weight: bold;
+}
+
+/* Navigation */
+.site-nav {
+  background-color: midnightblue;
+}
+
+.site-nav .navbar-brand {
+  color: white;
+  font-weight: bold;
+}
+
+.site-nav .nav-link {
+  color: lightgray;
+}
+
+.site-nav .nav-link:hover,
+.site-nav .nav-link.active {
+  color: gold;
+}
+
+/* Top banner on each page */
+.top-banner {
+  background-color: midnightblue;
+  color: white;
+  padding: 60px 0;
+}
+
+.top-banner h1 {
+  font-size: 42px;
+}
+
+.top-banner p {
+  color: lightgray;
+}
+
+.page-head {
+  background-color: midnightblue;
+  color: white;
+  padding: 40px 0;
+}
+
+.page-head h1 {
+  font-size: 32px;
+}
+
+.page-head p {
+  color: lightgray;
+  margin-bottom: 0;
+}
+
+/* Yellow button */
+.btn-yellow {
+  background-color: gold;
+  border-color: gold;
+  color: midnightblue;
+  font-weight: bold;
+}
+
+.btn-yellow:hover {
+  background-color: goldenrod;
+  border-color: goldenrod;
+  color: midnightblue;
+}
+
+/* Cards */
+.card {
+  border: 1px solid lightgray;
+}
+
+.card h3 {
+  font-size: 20px;
+}
+
+/* Transport badges */
+.badge-bus,
+.badge-jeep,
+.badge-uv {
+  padding: 4px 10px;
+  border-radius: 12px;
+  font-size: 12px;
+  font-weight: bold;
+  text-transform: uppercase;
+}
+
+.badge-bus {
+  background-color: lightsteelblue;
+  color: midnightblue;
+}
+
+.badge-jeep {
+  background-color: moccasin;
+  color: saddlebrown;
+}
+
+.badge-uv {
+  background-color: paleturquoise;
+  color: darkslategray;
+}
+
+/* Tables */
+
+table thead th {
+  background-color: midnightblue;
+  color: white;
+}
+
+.fare {
+  color: midnightblue;
+  font-weight: bold;
+}
+
+/* Fare calculator result box */
+.fare-result {
+  background-color: midnightblue;
+  color: white;
+  padding: 25px;
+  border-radius: 8px;
+}
+
+.fare-result .total {
+  color: gold;
+  font-size: 40px;
+  font-weight: bold;
+}
+
+/* Footer */
+.site-footer {
+  background-color: midnightblue;
+  color: lightgray;
+  padding: 40px 0 20px;
+  margin-top: 50px;
+}
+
+.site-footer h5 {
+  color: white;
+}
+
+.site-footer a {
+  color: lightgray;
+  text-decoration: none;
+}
+
+.site-footer a:hover {
+  color: gold;
+}
+
+.copyright {
+  border-top: 1px solid gray;
+  padding-top: 15px;
+  margin-top: 25px;
+}
